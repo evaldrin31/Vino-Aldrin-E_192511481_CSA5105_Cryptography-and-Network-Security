@@ -1,0 +1,14 @@
+note 432 IC {'Caesar': 0.0688, 'Monoalphabetic': 0.0688, 'Vigenere': 0.0448, 'Hill': 0.0388, 'Columnar': 0.0688}
+
+every tool on every cipher, share of the 432 letters recovered
+brute force, 25 shifts    100.0    9.0   16.7    1.9    4.9
+letter frequency           99.8   99.8    5.8    4.2    4.4
+Kasiski and IC            100.0   10.2  100.0    5.8    7.6
+row by row                  1.4    5.8    2.5  100.0    8.1
+digrams, all orders         2.3    3.2    4.2    3.0  100.0
+Caesar             88   100   100   100   100   100   100   100   100   100   100   100   100   100   100   100
+Monoalphabetic      0     0     0     0     0     0     0     5    15    32    60    82    90    92    90   100
+Vigenere            0     0     0     0     2     5    22    55    75    85    90    95    98    98    98    98
+Hill                0     0     0     0     2    12    55    88    95    98   100   100   100   100   100   100
+Columnar            2     5    18    25    52    70    92    98    98   100   100   100   100   100   100   100
+known letters, median and 90 %: {'Hill': (12, 18), 'Columnar': (7, 10)}
