@@ -12,3 +12,21 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 | Session 2 | `SESSION 2/Assignment I` | Task 3 | Bell-LaPadula model – levels and compartments, 17 worked access decisions, critique (emergency, billing write-down, tranquility, trusted subjects), verdict |
 | Session 3 | `SESSION 3/Assignment I` | Task 4, Task 5 | Four cipher schemes (monoalphabetic, Vigenère, Hill 3 × 3, columnar transposition) with algorithms and worked examples · Key spaces, a Hill inverse by hand, modular functions, key space versus real security · programs in `code` |
 | Session 4 | `SESSION 4/Assignment I` | Task 5, Task 6 | Key spaces, Hill inverse, modular functions · five worked attacks (brute force, letter frequency, Kasiski and IC, known plaintext on Hill, digrams), every attack on every scheme, ranking by resistance · programs in `code` |
+
+## Session work
+
+| Session | Before class | In class |
+|---|---|---|
+| Session 1 (21-12-2026) | [Caesar cipher in C](SESSION%201/Before%20Class/Caesar-Cipher-C-Program.pdf) ([caesar.c](SESSION%201/Before%20Class/caesar.c)) · [Network security, passive and active attacks](SESSION%201/Before%20Class/Network-Security.pdf) | [Discussion: types of security attacks](SESSION%201/In%20Class/Discussion-Security-Attacks.pdf) |
+| Session 2 (21-12-2026) | [Monoalphabetic cipher in C](SESSION%202/Before%20Class/Monoalphabetic-Cipher-C-Program.pdf) ([mono.c](SESSION%202/Before%20Class/mono.c)) · [Threats, risks and the CIA triad](SESSION%202/Before%20Class/Threats-Risks-CIA-Triad.pdf) | [Role-based learning: AIIMS breach](SESSION%202/In%20Class/Role-based-Learning-AIIMS-Breach.pdf) |
+| Session 3 (23-12-2026) | [Playfair cipher in C](SESSION%203/Before%20Class/Playfair-Cipher-C-Program.pdf) ([playfair.c](SESSION%203/Before%20Class/playfair.c)) · [Classical cryptography](SESSION%203/Before%20Class/Classical-Cryptography.pdf) | [Role-based learning: Caesar, monoalphabetic and Vigenère](SESSION%203/In%20Class/Role-based-Learning-Classical-Ciphers.pdf) |
+| Session 4 (23-12-2026) | [Polyalphabetic cipher in C](SESSION%204/Before%20Class/Polyalphabetic-Cipher-C-Program.pdf) ([vigenere.c](SESSION%204/Before%20Class/vigenere.c)) · [Playfair and Hill cipher](SESSION%204/Before%20Class/Playfair-and-Hill-Cipher.pdf) | [Discussion: Playfair and Hill problems](SESSION%204/In%20Class/Discussion-Playfair-and-Hill.pdf) |
+
+## Quiz scores (after class)
+
+| Session | Topic | Score |
+|---|---|---|
+| Session 1 | Network security, passive and active attacks | 5/5 (100%) |
+| Session 2 | Security threats, risks and the CIA triad | 5/5 (100%) |
+| Session 3 | Caesar, monoalphabetic and Vigenère ciphers | 5/5 (100%) |
+| Session 4 | Playfair and Hill ciphers | 5/5 (100%) |
