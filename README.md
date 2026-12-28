@@ -8,6 +8,10 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 
 ## Assignment I (CO1) – Secure Patient-Record Exchange for a Multi-Hospital Healthcare Network
 
+**Complete assignment, all 12 tasks in one document:** [ASSIGNMENT 1 (CO1) - ALL TASKS](ASSIGNMENT%201%20%28CO1%29%20-%20ALL%20TASKS)
+
+Earlier parts, by session:
+
 | Session | Folder | Tasks | Contents |
 |---|---|---|---|
 | Session 1 | `SESSION 1/Assignment I` | Task 1, Task 2 | Threats, attacks and risk evaluation (risk table, priority order) · Security goals mapping and gaps of classical ciphers |
