@@ -1,0 +1,69 @@
+Python 3.13.18 on Linux 
+1. known answers
+   Caesar, textbook        PHHWPHDIWHUWKHWRJDSDUWB       ok
+   Vigenere, textbook      ZICVTWQNGRZGVTWAVZHCQYGLMGJ   ok
+   Hill, textbook          LNSHDLEWMTRW                  ok
+   Columnar, textbook      TTNAAPTMTSUOAODWCOIXKNLYPETZ  ok
+   Monoalphabetic, Task 4  RDPYJKQDQSXLMSVKRDPHMSMQ      ok
+   Vigenere, Task 4        PMDOPGEMVBAHQXZWFAMFHBGK      ok
+   Hill, Task 4            DFKISFQAWLIOOGHYWVIGFTJE      ok
+   Columnar, Task 4        GTOTOPISNYDEASWEIITBDSEA      ok
+
+2. edge cases: decrypt(encrypt(m)) = m for 6 ciphers
+   empty message                       []                     0 symbols  ok
+   one symbol                          [A]                    1 symbols  ok
+   two symbols, Hill block not full    [7B]                   2 symbols  ok
+   patient ID with digits              [PT-20481]             8 symbols  ok
+   digits only                         [000123450]            9 symbols  ok
+   punctuation                         [3/DAY (7 DAYS).]     15 symbols  ok
+   decimal point                       [2.5MG]                5 symbols  ok
+   dose                                [AMOX 500MG]          10 symbols  ok
+   message that ends in X              [LOW FACTOR X]        12 symbols  ok
+   same symbol again and again         [AAAAAAAAAAAAAA]      14 symbols  ok
+   only spaces                         [     ]                5 symbols  ok
+   every symbol once                   [ABCDEFGHIJKLMN...]   46 symbols  ok
+
+3. wrong input is refused, never changed silently
+   small letters                 'o' is not in the alphabet, nothing was encrypted
+   a sign outside the alphabet   'µ' is not in the alphabet, nothing was encrypted
+   # in the message              '#' is reserved for filling
+   Hill key without inverse      det K = 10 has no inverse mod 26, choose another key
+   Hill key of 8 symbols         a Hill key needs 4 or 9 symbols
+   table with a repeated symbol  the table must contain every symbol exactly once
+   empty key                     the key is empty
+   damaged length                the length must be a multiple of 6
+
+4. random messages (0 to 80 symbols) with random keys, and with a wrong key
+   Caesar          1000 of 1000 come back right   wrong key gives another text 200 of 200
+   Monoalphabetic  1000 of 1000 come back right   wrong key gives another text 200 of 200
+   Vigenere        1000 of 1000 come back right   wrong key gives another text 200 of 200
+   Hill 3x3        1000 of 1000 come back right   wrong key gives another text 200 of 200
+   Columnar        1000 of 1000 come back right   wrong key gives another text 200 of 200
+   Two layers      1000 of 1000 come back right   wrong key gives another text 200 of 200
+
+5. the same texts for every cipher, time in milliseconds (encrypt / decrypt, best of 5)
+   symbols             Caesar  Monoalphabetic        Vigenere        Hill 3x3        Columnar      Two layers
+   100           0.02 /  0.01    0.02 /  0.01    0.02 /  0.01    0.08 /  0.08    0.01 /  0.00    0.03 /  0.02
+   1000          0.11 /  0.09    0.08 /  0.05    0.14 /  0.09    0.37 /  0.35    0.04 /  0.01    0.12 /  0.11
+   10000         1.10 /  0.87    0.78 /  0.49    1.11 /  0.89    3.49 /  3.27    0.33 /  0.10    1.13 /  0.99
+   100000       11.15 /  8.58    7.89 /  4.72   11.14 /  8.92   35.11 / 33.05    3.66 /  0.94   11.21 / 10.15
+
+6. attack tools: 10 new notes of 450 letters, a new random key every time
+   brute force on Caesar                 10 of 10 broken   letters right: worst 100.0%   0.00 s each
+   letter frequency on monoalphabetic    10 of 10 broken   letters right: worst 95.6%   0.52 s each
+   Kasiski and IC on Vigenere            10 of 10 broken   letters right: worst 100.0%   0.01 s each
+   30 known letters on Hill              10 of 10 broken   letters right: worst 100.0%   0.00 s each
+   row by row on Hill                    10 of 10 broken   letters right: worst 100.0%   0.16 s each
+   digrams on columnar                   10 of 10 broken   letters right: worst 100.0%   0.00 s each
+
+7. steganography
+   short report       94 symbols   read back True   scan restored True   only black pixels changed True
+   empty report        0 symbols   read back True   scan restored True   only black pixels changed True
+   longest report   7730 symbols   read back True   scan restored True   only black pixels changed True
+   border with noise (0 and 1)      read back True   only black pixels changed True
+   one symbol more: the report is too long for this scan
+   one hidden bit changed: refused 160 of 160
+   one symbol of the ciphertext changed: refused 1380 of 1380
+   wrong cipher key or wrong pixel key: refused 5 of 5
+
+8875 of 8875 tests passed

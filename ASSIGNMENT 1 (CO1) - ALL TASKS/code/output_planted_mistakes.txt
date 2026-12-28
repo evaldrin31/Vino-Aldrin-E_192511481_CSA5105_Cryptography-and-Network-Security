@@ -1,0 +1,13 @@
+no mistake                                all tests pass
+Vigenere decryption adds the key          found     first failure: Vigenere, textbook
+Hill inverse without the transpose        found     first failure: Hill, textbook
+Hill filled with X in real records        found     first failure: Hill 3x3, one symbol
+punctuation deleted, not refused          found     first failure: small letters
+two layers filled twice                   found     first failure: Two layers, one symbol
+Hill key without inverse accepted         found     first failure: Hill key without inverse
+hiding adds 1 instead of setting the bit  found     first failure: ValueError: no report found
+pixels taken from the whole scan          found     first failure: ValueError: report damaged or wrong key, do not use it
+A counts as 0 in the check digits         found     first failure: AMOX 500MG, symbol 11 changed to D
+check digits not compared                 found     first failure: bit 16
+Kasiski tool keeps the longest key        found     first failure: Kasiski and IC on Vigenere
+11 of 11 planted mistakes found

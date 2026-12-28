@@ -1,0 +1,43 @@
+report 180 symbols, sealed 186 symbols, 1132 bits
+   -VX(QVOAW)VTZ%%M+KW3K:%+I%QML%+SHLITH63H4.X566V70K..%M9HUH2ISRRVV3,:P,P,,GQNPG,TPGG24,VUPGTEB
+   ,H:7ULDVL:L:IO/OJVLHD:/1HH:Z+Q#7MH4QEMMWJ-I-EIFRIXPVQKETLR--SP)5U-B3P4Q0YT55NBU31BUMYPQ5M%4BX
+pixels 65536 black border 46427 head 19109 | longest report: border 7730 symbols, whole scan 10916
+saved PNG: report read | changed pixels: border 509 head 0 | PSNR 69.2 dB | scan restored exactly: True
+
+1. effect on the lesion, lowest bits of the whole scan filled (average of 20 fillings)
+bits          PSNR  largest change  contrast  CNR  size mm2 (from, to)  false spot below the lesion
+0                -  0                   11.9  4.4  59                     2.9
+1             51.1  1                   11.9  4.3  57 (55 to 60)          2.9
+2             43.1  3                   12.1  3.9  58 (55 to 61)          3.2
+3             36.2  7                   10.9  2.8  58 (54 to 62)          5.1
+4             29.9  15                  15.2  2.9  62 (56 to 65)          9.9
+5             23.6  31                  30.4  2.9  62 (56 to 64)         19.9
+our design    69.2  1                   11.9  4.4  59                     2.9
+
+2. where the report is hidden (chi-square near 1 means: hidden data)
+                                 PSNR  head pixels changed  chi2 used part  chi2 head  odd border pixels
+original scan                     inf                    0           0.701      0.002                  0
+first head pixels, in order      68.7                  580           0.997      0.007                  0
+spread over the head             68.9                  545           0.801      0.004                  0
+head completely filled           56.5                 9545           0.998      1.000                  0
+our design: border               69.2                    0           0.701      0.002                509
+head filled by 0%:0.002 10%:0.016 20%:0.050 30%:0.135 40%:0.232 50%:0.709 60%:0.947 70%:0.996 80%:0.998 90%:1.000 100%:1.000
+
+3. robustness: symbols still right, hidden in the border and in the head, and the answer of our program
+no change (PNG)            100.0% 100.0%   report read
+JPEG quality 100             7.0%  57.5%   refused: the length must be a multiple of 6
+JPEG quality 95              1.1%   1.1%   refused: report damaged or wrong key, do not use it
+JPEG quality 90              0.5%   1.1%   refused: report damaged or wrong key, do not use it
+JPEG quality 75              1.1%   1.1%   refused: report damaged or wrong key, do not use it
+one grey level brighter      0.0%   0.0%   refused: no report found
+half size and back           0.5%   2.2%   refused: report damaged or wrong key, do not use it
+turned by 1 degree           0.5%   1.6%   refused: report damaged or wrong key, do not use it
+moved by 1 row               0.5%   1.6%   refused: report damaged or wrong key, do not use it
+one hidden bit changed, all 1132 cases: not noticed 0
+
+4. hiding without encryption
+pixel orders possible: 43680 x 46427 = 2.03e+09
+hidden only: found after 7496015 tests, 0.4 s
+   PATIENT ID PT-20481. MRI BRAIN. DIAGNOSIS: LESION OF 9 MM IN THE LEFT FRONTAL LOBE, NO BLEED
+   ING. PRESCRIPTION: LEVETIRACETAM 500MG, 2/DAY. REPEAT THE SCAN IN 6 WEEKS (DR. ON CALL).
+encrypted, then hidden: nothing readable after all 22233120 tests, 1.0 s

@@ -1,0 +1,18 @@
+10,080 letters of clinical notes
+                          IC  commonest  rarest  distance from flat  from English
+Plain text            0.0669      10.4%    0.0%               36.3%          0.0%
+Caesar                0.0669      10.4%    0.0%               36.3%         56.5%
+Monoalphabetic        0.0669      10.4%    0.0%               36.3%         48.6%
+Vigenere              0.0425       6.3%    1.2%               12.6%         43.3%
+Hill 3x3              0.0394       5.0%    2.8%                6.6%         35.8%
+Columnar              0.0669      10.4%    0.0%               36.3%          0.0%
+Vigenere + columnar   0.0425       6.3%    1.2%               12.6%         43.3%
+
+attack made for each cipher, letters recovered / seconds
+letters                             210              1050             10080
+Caesar                   100.0%  0.00 s    100.0%  0.01 s    100.0%  0.09 s
+Monoalphabetic            45.2%  0.35 s    100.0%  1.80 s    100.0% 18.00 s
+Vigenere                 100.0%  0.01 s    100.0%  0.01 s    100.0%  0.06 s
+Hill 3x3                 100.0%  0.12 s    100.0%  0.46 s    100.0%  4.51 s
+Columnar                 100.0%  0.01 s    100.0%  0.01 s    100.0%  0.04 s
+Vigenere + columnar      100.0%  0.17 s    100.0%  0.63 s    100.0%  5.95 s

@@ -1,0 +1,36 @@
+Insider test - Vino Aldrin E, 192511481
+
+1. first design: Vigenere 12 + columnar 9, one key, 300 copied messages
+   secret keys: 4R(7(WJYAX4R UOWTHRAEY
+   362,880 column orders tried on 2 messages, 17280 fit the header, message 3 decides: 0.5 s
+   key found: 4R(7(WJYAX4R | messages read: 300 of 300
+   PATIENT ID PT-81818. DIAGNOSIS: FATTY LIVER. THE PATIENT REPORTS THIRST AND TIREDNESS AND 
+
+2. other keys, 20 clinics: 20 of 20 opened with three copied messages
+
+3. new design: one key line per message (24 symbols + 10 columns), codes, random filling
+   read by the hospital: 300 of 300
+   the same attack (header known, 9 columns): 0 fits
+   coincidence of the same place in all messages: first design 0.2309, new design 0.0213, random 0.0213
+
+4. changes on the line, new design
+   20000 random changes of 1 to 3 symbols: accepted 1
+   300 old messages sent again as the next one: accepted 0
+   the insider writes his own message with a stolen key line: PT-20481. + AMOX 900MG, 3/DAY. -> ACCEPTED
+
+5. one key line for one message: how long may the message be? (the attacker even gets the column order as a present)
+      72 symbols:  43.7% of the key symbols found, signal of the right order   2.0 (chance alone reaches about 5 in 10! orders)
+      96 symbols:  56.0% of the key symbols found, signal of the right order   3.4 (chance alone reaches about 5 in 10! orders)
+     120 symbols:  67.7% of the key symbols found, signal of the right order   4.4 (chance alone reaches about 5 in 10! orders)
+     144 symbols:  75.0% of the key symbols found, signal of the right order   5.2 (chance alone reaches about 5 in 10! orders)
+     240 symbols:  94.1% of the key symbols found, signal of the right order   9.1 (chance alone reaches about 5 in 10! orders)
+     480 symbols:  99.8% of the key symbols found, signal of the right order  19.4 (chance alone reaches about 5 in 10! orders)
+     960 symbols: 100.0% of the key symbols found, signal of the right order  39.0 (chance alone reaches about 5 in 10! orders)
+
+6. key as long as the message, used once (one-time key)
+   ciphertext       .WF-Y 7JZTBMW#OAARKS0HAY#PY#9-VTAXK)I7:V+2TA8H8/)5D, 
+   with the key     BIOPSY PT-20481: THE LESION IS HARMLESS, NO SURGERY. 
+   with another key BIOPSY PT-20481: THE LESION IS CANCER, OPERATE TODAY 
+   both keys are equally likely, so the ciphertext gives nothing away
+
+7. key book of one clinic for 30 days: 1350 short messages 45900 symbols + 450 notes of 500 symbols 229500 symbols = 275400 ; 25 clinics 6885000
