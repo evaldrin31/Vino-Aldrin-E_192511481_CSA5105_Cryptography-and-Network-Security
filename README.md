@@ -26,6 +26,10 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 | Session 5 (28-12-2026) | [Affine Caesar cipher in C](SESSION%205/Before%20Class/Affine-Caesar-Cipher-C-Program.pdf) ([affine.c](SESSION%205/Before%20Class/affine.c)) · [Transposition and steganography](SESSION%205/Before%20Class/Transposition-and-Steganography.pdf) | [Discussion: transposition and steganography](SESSION%205/In%20Class/Discussion-Transposition-and-Steganography.pdf) ([stego.py](SESSION%205/In%20Class/stego.py)) |
 | Session 6 (28-12-2026) | [Breaking an affine cipher in C](SESSION%206/Before%20Class/Breaking-Affine-Cipher-C-Program.pdf) ([breakaffine.c](SESSION%206/Before%20Class/breakaffine.c)) · [Euclidean Algorithm](SESSION%206/Before%20Class/Euclidean-Algorithm.pdf) ([gcd.c](SESSION%206/Before%20Class/gcd.c)) | [Discussion: GCD problems](SESSION%206/In%20Class/Discussion-GCD-Problems.pdf) |
 
+## Lab programs
+
+Programs 1 to 10 in C and Python with output: [LAB PROGRAMS](LAB%20PROGRAMS)
+
 ## C programs
 
 The screenshots show the programs compiled with gcc and run in a Linux terminal.
