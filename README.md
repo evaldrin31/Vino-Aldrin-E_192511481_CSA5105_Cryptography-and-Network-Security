@@ -21,6 +21,7 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 | Session 2 (21-12-2026) | [Monoalphabetic cipher in C](SESSION%202/Before%20Class/Monoalphabetic-Cipher-C-Program.pdf) ([mono.c](SESSION%202/Before%20Class/mono.c)) · [Threats, risks and the CIA triad](SESSION%202/Before%20Class/Threats-Risks-CIA-Triad.pdf) | [Role-based learning: AIIMS breach](SESSION%202/In%20Class/Role-based-Learning-AIIMS-Breach.pdf) |
 | Session 3 (23-12-2026) | [Playfair cipher in C](SESSION%203/Before%20Class/Playfair-Cipher-C-Program.pdf) ([playfair.c](SESSION%203/Before%20Class/playfair.c)) · [Classical cryptography](SESSION%203/Before%20Class/Classical-Cryptography.pdf) | [Role-based learning: Caesar, monoalphabetic and Vigenère](SESSION%203/In%20Class/Role-based-Learning-Classical-Ciphers.pdf) |
 | Session 4 (23-12-2026) | [Polyalphabetic cipher in C](SESSION%204/Before%20Class/Polyalphabetic-Cipher-C-Program.pdf) ([vigenere.c](SESSION%204/Before%20Class/vigenere.c)) · [Playfair and Hill cipher](SESSION%204/Before%20Class/Playfair-and-Hill-Cipher.pdf) | [Discussion: Playfair and Hill problems](SESSION%204/In%20Class/Discussion-Playfair-and-Hill.pdf) |
+| Session 5 (28-12-2026) | [Affine Caesar cipher in C](SESSION%205/Before%20Class/Affine-Caesar-Cipher-C-Program.pdf) ([affine.c](SESSION%205/Before%20Class/affine.c)) · [Transposition and steganography](SESSION%205/Before%20Class/Transposition-and-Steganography.pdf) | |
 
 ## Quiz scores (after class)
 
