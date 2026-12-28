@@ -1,3 +1,4 @@
+# Vino Aldrin E, 192511481
 # CSA5105 Assignment I, section 5.4: index of coincidence of each scheme and the attack on the monoalphabetic one
 # compile the attack first: gcc -O2 -o break_mono break_mono.c
 import os,re,subprocess

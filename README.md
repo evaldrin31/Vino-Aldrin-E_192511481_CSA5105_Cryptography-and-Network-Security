@@ -4,6 +4,8 @@
 SIMATS School of Engineering, Chennai
 HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 
+© 2026 Vino Aldrin E. This is my own coursework repository. Please do not copy or submit it as your own work.
+
 ## Assignment I (CO1) – Secure Patient-Record Exchange for a Multi-Hospital Healthcare Network
 
 | Session | Folder | Tasks | Contents |

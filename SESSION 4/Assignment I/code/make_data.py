@@ -1,3 +1,4 @@
+# Vino Aldrin E, 192511481
 # makes the test texts: invented clinic notes, the same text on every computer because the seed is fixed
 import hashlib,random
 from ciphers import RECORD

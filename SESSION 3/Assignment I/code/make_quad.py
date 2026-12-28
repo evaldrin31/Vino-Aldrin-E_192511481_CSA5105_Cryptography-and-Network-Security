@@ -1,3 +1,4 @@
+# Vino Aldrin E, 192511481
 # makes quad.bin, the table of four-letter groups in general English (nothing from note.txt goes into it)
 # needs the wordfreq word list: pip install wordfreq
 import array,math,random

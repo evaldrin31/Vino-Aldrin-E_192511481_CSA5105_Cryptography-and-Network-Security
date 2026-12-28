@@ -1,3 +1,4 @@
+/* Vino Aldrin E, 192511481 */
 #include <stdio.h>
 int main() {
     int a, b, r;
