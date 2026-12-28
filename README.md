@@ -26,33 +26,35 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 
 ## C programs
 
-| Session | Folder | Program | File |
-|---|---|---|---|
-| 1 | Before Class | Caesar cipher | [caesar.c](SESSION%201/Before%20Class/caesar.c) |
-| 2 | Before Class | Monoalphabetic cipher | [mono.c](SESSION%202/Before%20Class/mono.c) |
-| 3 | Before Class | Playfair cipher | [playfair.c](SESSION%203/Before%20Class/playfair.c) |
-| 3 | In Class | Caesar cipher | [caesar.c](SESSION%203/In%20Class/caesar.c) |
-| 3 | In Class | Monoalphabetic cipher | [mono.c](SESSION%203/In%20Class/mono.c) |
-| 3 | In Class | Vigenère cipher | [vigenere.c](SESSION%203/In%20Class/vigenere.c) |
-| 3 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%203/Assignment%20I/code/check_ciphers.c) |
-| 3 | Assignment I | Index of coincidence (needs ciphers.h) | [ic.c](SESSION%203/Assignment%20I/code/ic.c) |
-| 3 | Assignment I | Breaking a monoalphabetic cipher | [break_mono.c](SESSION%203/Assignment%20I/code/break_mono.c) |
-| 4 | Before Class | Polyalphabetic (Vigenère) cipher | [vigenere.c](SESSION%204/Before%20Class/vigenere.c) |
-| 4 | Before Class | Playfair cipher | [playfair.c](SESSION%204/Before%20Class/playfair.c) |
-| 4 | Before Class | Hill cipher | [hill.c](SESSION%204/Before%20Class/hill.c) |
-| 4 | In Class | Playfair cipher | [playfair.c](SESSION%204/In%20Class/playfair.c) |
-| 4 | In Class | Hill cipher | [hill.c](SESSION%204/In%20Class/hill.c) |
-| 4 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%204/Assignment%20I/code/check_ciphers.c) |
-| 4 | Assignment I | Five attacks on the ciphers (needs ciphers.h) | [attacks.c](SESSION%204/Assignment%20I/code/attacks.c) |
-| 5 | Before Class | Affine Caesar cipher | [affine.c](SESSION%205/Before%20Class/affine.c) |
-| 5 | Before Class | Rail Fence cipher | [railfence.c](SESSION%205/Before%20Class/railfence.c) |
-| 5 | Before Class | Columnar Transposition | [columnar.c](SESSION%205/Before%20Class/columnar.c) |
-| 5 | In Class | Rail Fence cipher | [railfence.c](SESSION%205/In%20Class/railfence.c) |
-| 5 | In Class | Columnar Transposition | [columnar.c](SESSION%205/In%20Class/columnar.c) |
-| 5 | In Class | Hiding a message in a BMP image | [stego.c](SESSION%205/In%20Class/stego.c) |
-| 6 | Before Class | Breaking an affine cipher | [breakaffine.c](SESSION%206/Before%20Class/breakaffine.c) |
-| 6 | Before Class | Euclidean Algorithm | [gcd.c](SESSION%206/Before%20Class/gcd.c) |
-| 6 | In Class | Euclidean Algorithm | [gcd.c](SESSION%206/In%20Class/gcd.c) |
+The screenshots show the programs compiled with gcc and run in a Linux terminal.
+
+| Session | Folder | Program | File | Output |
+|---|---|---|---|---|
+| 1 | Before Class | Caesar cipher | [caesar.c](SESSION%201/Before%20Class/caesar.c) | [screenshot](SESSION%201/Before%20Class/caesar-output.png) |
+| 2 | Before Class | Monoalphabetic cipher | [mono.c](SESSION%202/Before%20Class/mono.c) | [screenshot](SESSION%202/Before%20Class/mono-output.png) |
+| 3 | Before Class | Playfair cipher | [playfair.c](SESSION%203/Before%20Class/playfair.c) | [screenshot](SESSION%203/Before%20Class/playfair-output.png) |
+| 3 | In Class | Caesar cipher | [caesar.c](SESSION%203/In%20Class/caesar.c) | [screenshot](SESSION%203/In%20Class/caesar-output.png) |
+| 3 | In Class | Monoalphabetic cipher | [mono.c](SESSION%203/In%20Class/mono.c) | [screenshot](SESSION%203/In%20Class/mono-output.png) |
+| 3 | In Class | Vigenère cipher | [vigenere.c](SESSION%203/In%20Class/vigenere.c) | [screenshot](SESSION%203/In%20Class/vigenere-output.png) |
+| 3 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%203/Assignment%20I/code/check_ciphers.c) | [screenshot](SESSION%203/Assignment%20I/code/check_ciphers-output.png) |
+| 3 | Assignment I | Index of coincidence (needs ciphers.h) | [ic.c](SESSION%203/Assignment%20I/code/ic.c) | [screenshot](SESSION%203/Assignment%20I/code/ic-output.png) |
+| 3 | Assignment I | Breaking a monoalphabetic cipher | [break_mono.c](SESSION%203/Assignment%20I/code/break_mono.c) | [screenshot](SESSION%203/Assignment%20I/code/break_mono-output.png) |
+| 4 | Before Class | Polyalphabetic (Vigenère) cipher | [vigenere.c](SESSION%204/Before%20Class/vigenere.c) | [screenshot](SESSION%204/Before%20Class/vigenere-output.png) |
+| 4 | Before Class | Playfair cipher | [playfair.c](SESSION%204/Before%20Class/playfair.c) | [screenshot](SESSION%204/Before%20Class/playfair-output.png) |
+| 4 | Before Class | Hill cipher | [hill.c](SESSION%204/Before%20Class/hill.c) | [screenshot](SESSION%204/Before%20Class/hill-output.png) |
+| 4 | In Class | Playfair cipher | [playfair.c](SESSION%204/In%20Class/playfair.c) | [screenshot](SESSION%204/In%20Class/playfair-output.png) |
+| 4 | In Class | Hill cipher | [hill.c](SESSION%204/In%20Class/hill.c) | [screenshot](SESSION%204/In%20Class/hill-output.png) |
+| 4 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%204/Assignment%20I/code/check_ciphers.c) | [screenshot](SESSION%204/Assignment%20I/code/check_ciphers-output.png) |
+| 4 | Assignment I | Five attacks on the ciphers (needs ciphers.h) | [attacks.c](SESSION%204/Assignment%20I/code/attacks.c) | [screenshot](SESSION%204/Assignment%20I/code/attacks-output.png) |
+| 5 | Before Class | Affine Caesar cipher | [affine.c](SESSION%205/Before%20Class/affine.c) | [screenshot](SESSION%205/Before%20Class/affine-output.png) |
+| 5 | Before Class | Rail Fence cipher | [railfence.c](SESSION%205/Before%20Class/railfence.c) | [screenshot](SESSION%205/Before%20Class/railfence-output.png) |
+| 5 | Before Class | Columnar Transposition | [columnar.c](SESSION%205/Before%20Class/columnar.c) | [screenshot](SESSION%205/Before%20Class/columnar-output.png) |
+| 5 | In Class | Rail Fence cipher | [railfence.c](SESSION%205/In%20Class/railfence.c) | [screenshot](SESSION%205/In%20Class/railfence-output.png) |
+| 5 | In Class | Columnar Transposition | [columnar.c](SESSION%205/In%20Class/columnar.c) | [screenshot](SESSION%205/In%20Class/columnar-output.png) |
+| 5 | In Class | Hiding a message in a BMP image | [stego.c](SESSION%205/In%20Class/stego.c) | [screenshot](SESSION%205/In%20Class/stego-output.png) |
+| 6 | Before Class | Breaking an affine cipher | [breakaffine.c](SESSION%206/Before%20Class/breakaffine.c) | [screenshot](SESSION%206/Before%20Class/breakaffine-output.png) |
+| 6 | Before Class | Euclidean Algorithm | [gcd.c](SESSION%206/Before%20Class/gcd.c) | [screenshot](SESSION%206/Before%20Class/gcd-output.png) |
+| 6 | In Class | Euclidean Algorithm | [gcd.c](SESSION%206/In%20Class/gcd.c) | [screenshot](SESSION%206/In%20Class/gcd-output.png) |
 
 ## Quiz scores (after class)
 
