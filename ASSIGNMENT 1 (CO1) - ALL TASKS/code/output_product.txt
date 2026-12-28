@@ -1,0 +1,22 @@
+420 letters, keys PHARMACY, MEDICS and THERAPY
+                           IC  IC every 6th   attack for one layer: brute  frequency  Kasiski  rows  digrams
+plain text             0.0687        0.0715                                0.0%    99.8%   100.0%   100.0%     6.0%
+monoalphabetic         0.0687        0.0715                                9.0%    99.8%     9.3%     3.6%     2.4%
+Vigenere               0.0440        0.0715                               16.7%     7.6%   100.0%     2.6%     4.3%
+mono + columnar        0.0687        0.0689                                5.0%     6.9%     5.0%     3.6%     2.6%
+columnar               0.0687        0.0689                                5.0%     9.3%     9.0%     7.1%   100.0%
+Vigenere + columnar    0.0440        0.0453                                3.6%     4.0%     4.5%     5.2%     2.6%
+letter E goes to {'plain text': 1, 'monoalphabetic': 1, 'Vigenere': 6}
+
+both layers attacked together
+   mono + columnar      99.8%  1.6 s
+   Vigenere + columnar  100.0%  0.3 s
+   key lengths 6 and 6  100.0%  0.00 s   IC of the six pieces: 0.0715
+
+success rate (at least 90% of the letters right), 20 random texts and keys for each number
+letters                               70   140   210   280   420   560   840  1400
+Vigenere 6                            15    85   100    95   100    85   100   100
+columnar 7                            70   100   100   100   100   100   100   100
+mono + columnar 7                      0     5    25    65    90    75    90    90
+Vigenere 6 + columnar 7                5    55   100   100    95   100   100   100
+Vigenere 11 + columnar 7               0    25    90   100   100   100   100   100

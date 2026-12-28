@@ -1,5 +1,5 @@
 /* Vino Aldrin E, 192511481
-   CSA5105 Assignment 1, Task 12: the insider opens Vigenere (12 symbols) + columnar (9 columns) from three copied messages
+   CSA5105 Assignment 1, Task 12: the insider opens Vigenere (11 symbols) + columnar (9 columns) from three copied messages
    he only knows that every message starts with PATIENT ID PT- */
 #include <stdio.h>
 #include <string.h>
@@ -9,7 +9,7 @@ const char AL[] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,:-/()%+#", HEAD[] = "P
 const char *MSG[3] = {"PATIENT ID PT-20481. DIAGNOSIS: TYPE TWO DIABETES. PRESCRIPTION: METFORMIN 500MG, 2/DAY.",
     "PATIENT ID PT-77310. DIAGNOSIS: UNSTABLE ANGINA. PRESCRIPTION: ATORVASTATIN 10MG AT NIGHT.",
     "PATIENT ID PT-51906. DIAGNOSIS: DENGUE FEVER. PRESCRIPTION: PARACETAMOL 650MG, 3/DAY."};
-const char SECRET[] = "4R(7K+JYAX4Q";
+const char SECRET[] = "4R(7K+JYAX4";
 int ORDER[9] = {6, 8, 3, 5, 0, 7, 4, 2, 1};   /* columns in the order of reading */
 int at(char x) { return strchr(AL, x) - AL; }
 void encrypt(const char *m, char *c) {
@@ -17,14 +17,14 @@ void encrypt(const char *m, char *c) {
     int n = strlen(m), p = 0;
     strcpy(t, m);
     while (n % 9) t[n++] = '#';
-    for (int i = 0; i < n; i++) t[i] = AL[(at(t[i]) + at(SECRET[i % 12])) % N];
+    for (int i = 0; i < n; i++) t[i] = AL[(at(t[i]) + at(SECRET[i % 11])) % N];
     for (int k = 0; k < 9; k++) for (int i = ORDER[k]; i < n; i += 9) c[p++] = t[i];
     c[p] = 0;
 }
 void decrypt(const char *c, char *m, const int *o, const int *key) {
     int n = strlen(c), r = n / 9;
     for (int k = 0; k < 9; k++) for (int i = 0; i < r; i++) m[i * 9 + o[k]] = c[k * r + i];
-    for (int i = 0; i < n; i++) m[i] = AL[(at(m[i]) - key[i % 12] + N) % N];
+    for (int i = 0; i < n; i++) m[i] = AL[(at(m[i]) - key[i % 11] + N) % N];
     m[n] = 0;
 }
 int next(int *a) {
@@ -49,7 +49,7 @@ int main() {
         for (int i = 0; i < 14 && ok; i++) {
             int a = strchr(AL, c[0][pos[i%9] * (strlen(c[0]) / 9) + i / 9]) - AL, b = strchr(AL, c[1][pos[i%9] * (strlen(c[1]) / 9) + i / 9]) - AL;
             key[i] = (a - at(HEAD[i]) + N) % N;
-            ok = key[i] == (b - at(HEAD[i]) + N) % N && (i < 12 || key[i] == key[i-12]);
+            ok = key[i] == (b - at(HEAD[i]) + N) % N && (i < 11 || key[i] == key[i-11]);
         }
         if (!ok) continue;
         fit++;
@@ -58,7 +58,7 @@ int main() {
     } while (next(o));
     printf("\ncolumn orders tried: %d of 362880, fit the header: %d, time %.2f s\n", tried, fit, (double)(clock() - t) / CLOCKS_PER_SEC);
     printf("key found: ");
-    for (int i = 0; i < 12; i++) printf("%c", AL[key[i]]);
+    for (int i = 0; i < 11; i++) printf("%c", AL[key[i]]);
     printf("  columns:");
     for (int i = 0; i < 9; i++) printf(" %d", o[i] + 1);
     printf("\n\n");
