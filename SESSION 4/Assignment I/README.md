@@ -5,6 +5,8 @@
 | File | What it is |
 |---|---|
 | `Vino Aldrin E 192511481 CSA5105 Assignment I Task 5 and 6.pdf` | The report |
+| `code/ciphers.h`, `code/check_ciphers.c` | C program: the ciphers, worked examples, Hill inverse and key counts (section 5.5) |
+| `code/attacks.c` | C program: the five attacks, every attack on every cipher, and known plaintext on Hill (section 6.7). The letter frequency attack uses random swaps, so its values on the wrong ciphers differ a little from the report |
 | `code/ciphers.py` | The ciphers: Caesar, monoalphabetic, Vigenère, Hill, columnar |
 | `code/attacks.py` | The attacks: brute force, letter frequency, Kasiski and index of coincidence, known plaintext and row by row on Hill, digrams |
 | `code/task6.py`, `code/output_task6.txt` | Every attack on every scheme and the success rate against text length (sections 6.7 and 6.8) |
@@ -16,6 +18,8 @@
 
 ```
 cd code
+gcc -o check_ciphers check_ciphers.c && ./check_ciphers
+gcc -O2 -o attacks attacks.c -lm && ./attacks
 python3 check_ciphers.py
 python3 task6.py fast        # a few seconds
 python3 task6.py             # full test, a few minutes

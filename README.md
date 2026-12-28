@@ -24,6 +24,36 @@ HS1 Dec 2026 – Mar 2027 (UG) · Slot A · Faculty: Sudhagar D
 | Session 5 (28-12-2026) | [Affine Caesar cipher in C](SESSION%205/Before%20Class/Affine-Caesar-Cipher-C-Program.pdf) ([affine.c](SESSION%205/Before%20Class/affine.c)) · [Transposition and steganography](SESSION%205/Before%20Class/Transposition-and-Steganography.pdf) | [Discussion: transposition and steganography](SESSION%205/In%20Class/Discussion-Transposition-and-Steganography.pdf) ([stego.py](SESSION%205/In%20Class/stego.py)) |
 | Session 6 (28-12-2026) | [Breaking an affine cipher in C](SESSION%206/Before%20Class/Breaking-Affine-Cipher-C-Program.pdf) ([breakaffine.c](SESSION%206/Before%20Class/breakaffine.c)) · [Euclidean Algorithm](SESSION%206/Before%20Class/Euclidean-Algorithm.pdf) ([gcd.c](SESSION%206/Before%20Class/gcd.c)) | [Discussion: GCD problems](SESSION%206/In%20Class/Discussion-GCD-Problems.pdf) |
 
+## C programs
+
+| Session | Folder | Program | File |
+|---|---|---|---|
+| 1 | Before Class | Caesar cipher | [caesar.c](SESSION%201/Before%20Class/caesar.c) |
+| 2 | Before Class | Monoalphabetic cipher | [mono.c](SESSION%202/Before%20Class/mono.c) |
+| 3 | Before Class | Playfair cipher | [playfair.c](SESSION%203/Before%20Class/playfair.c) |
+| 3 | In Class | Caesar cipher | [caesar.c](SESSION%203/In%20Class/caesar.c) |
+| 3 | In Class | Monoalphabetic cipher | [mono.c](SESSION%203/In%20Class/mono.c) |
+| 3 | In Class | Vigenère cipher | [vigenere.c](SESSION%203/In%20Class/vigenere.c) |
+| 3 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%203/Assignment%20I/code/check_ciphers.c) |
+| 3 | Assignment I | Index of coincidence (needs ciphers.h) | [ic.c](SESSION%203/Assignment%20I/code/ic.c) |
+| 3 | Assignment I | Breaking a monoalphabetic cipher | [break_mono.c](SESSION%203/Assignment%20I/code/break_mono.c) |
+| 4 | Before Class | Polyalphabetic (Vigenère) cipher | [vigenere.c](SESSION%204/Before%20Class/vigenere.c) |
+| 4 | Before Class | Playfair cipher | [playfair.c](SESSION%204/Before%20Class/playfair.c) |
+| 4 | Before Class | Hill cipher | [hill.c](SESSION%204/Before%20Class/hill.c) |
+| 4 | In Class | Playfair cipher | [playfair.c](SESSION%204/In%20Class/playfair.c) |
+| 4 | In Class | Hill cipher | [hill.c](SESSION%204/In%20Class/hill.c) |
+| 4 | Assignment I | Four ciphers, worked examples (needs ciphers.h) | [check_ciphers.c](SESSION%204/Assignment%20I/code/check_ciphers.c) |
+| 4 | Assignment I | Five attacks on the ciphers (needs ciphers.h) | [attacks.c](SESSION%204/Assignment%20I/code/attacks.c) |
+| 5 | Before Class | Affine Caesar cipher | [affine.c](SESSION%205/Before%20Class/affine.c) |
+| 5 | Before Class | Rail Fence cipher | [railfence.c](SESSION%205/Before%20Class/railfence.c) |
+| 5 | Before Class | Columnar Transposition | [columnar.c](SESSION%205/Before%20Class/columnar.c) |
+| 5 | In Class | Rail Fence cipher | [railfence.c](SESSION%205/In%20Class/railfence.c) |
+| 5 | In Class | Columnar Transposition | [columnar.c](SESSION%205/In%20Class/columnar.c) |
+| 5 | In Class | Hiding a message in a BMP image | [stego.c](SESSION%205/In%20Class/stego.c) |
+| 6 | Before Class | Breaking an affine cipher | [breakaffine.c](SESSION%206/Before%20Class/breakaffine.c) |
+| 6 | Before Class | Euclidean Algorithm | [gcd.c](SESSION%206/Before%20Class/gcd.c) |
+| 6 | In Class | Euclidean Algorithm | [gcd.c](SESSION%206/In%20Class/gcd.c) |
+
 ## Quiz scores (after class)
 
 | Session | Topic | Score |
