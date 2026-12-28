@@ -1,4 +1,4 @@
-/* Columnar Transposition with a key word
+/* Columnar Transposition with a key word, empty cells take the key letter of their column
    Vino Aldrin E, 192511481 */
 #include <stdio.h>
 #include <string.h>
@@ -15,7 +15,7 @@ int main() {
     for (int i = 0; text[i]; i++)
         if (isalpha((unsigned char)text[i])) p[n++] = toupper((unsigned char)text[i]);
     len = n;
-    while (n % m) p[n++] = 'X';
+    while (n % m) { p[n] = key[n % m]; n++; }
     p[n] = c[n] = d[n] = 0;
     rows = n / m;
     for (int i = 1; i < m; i++)   /* sort the columns by key letter */
@@ -31,7 +31,7 @@ int main() {
     j = 0;
     for (int i = 0; i < m; i++)
         for (int r = 0; r < rows; r++) d[r * m + order[i]] = c[j++];
-    d[len] = 0;   /* remove the filling X */
+    d[len] = 0;   /* remove the filling letters */
     printf("Decrypted: %s\n", d);
     return 0;
 }
